@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 5fr 5fr 5fr 2fr 1.5fr 1.5fr 1fr;
+            grid-template-rows: 50px 200px 80px 150px 100px 50px;
+            grid-template-areas:
+                "box1 box1 box1 box1 box1 box1 "
+                "box3 box3 box3 box3 box3 box3"
+                "box2 box11 box12 box4 box4 box4"
+                "box10 box10 box8 box8 box8 box8"
+                "box7 box7 box7 box7 box7 box7"
+                "box9 box9 box9 box9 box9 box9"
+                "box9 box9 box9 box9 box9 box9";
+        }
+
+        .box1 {
+            background-color: #14ec5c;
+            grid-area: box1;
+        }
+
+        .box2 {
+            background-color: #f00787;
+            grid-area: box2;
+        }
+        .box3{
+            background-color: #fa732f;
+            grid-area: box3;
+        }
+        .box4{
+            background-color: #1d04ad;
+            grid-area: box4;
+        }
+        .box5{
+            background-color: #f80909;
+            grid-area: box5;
+        }
+        .box6{
+            background-color: #cc0613;
+            grid-area: box6;
+        }
+        .box7{
+            background-color: #6b3c04db;
+            grid-area: box7;
+        }
+        .box8{
+            background-color: #0b8ab9dd;
+            grid-area: box8;
+        }
+        .box9{
+            background-color: #9d09ed;
+            grid-area: box9;
+        }
+        .box10{
+            background-color: #c40505;
+            grid-area: box10;
+        }
+         .box11{
+            background-color: #076966;
+            grid-area: box11;
+        }
+        .box12{
+            background-color: #06963f;
+            grid-area: box12;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box1"></div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+        <div class="box4"></div>
+        <div class="box5"></div>
+        <div class="box6"></div>
+        <div class="box7"></div>
+        <div class="box8"></div>
+         <div class="box9"></div>
+         <div class="box10"></div>
+           <div class="box11"></div>
+            <div class="box12"></div>
+    </div>
+</body>
+
+</html>

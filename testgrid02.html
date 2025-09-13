@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.5fr ;
+            grid-template-rows: 50px 100px 100px 100px ;
+            grid-template-areas:
+                "box2 box3 box3 box1"
+                "box2 box3 box3 box1"
+                "box2 box4 box5 box6"
+                "box2 box7 box8 box6";
+        }
+
+        .box1 {
+            background-color: #61056de0;
+            grid-area: box1;
+        }
+
+        .box2 {
+            background-color: #9aff4d;
+            grid-area: box2;
+        }
+        .box3{
+            background-color: #fb8d33;
+            grid-area: box3;
+        }
+        .box4{
+            background-color: #33edd1;
+            grid-area: box4;
+        }
+        .box5{
+            background-color: #e72525;
+            grid-area: box5;
+        }
+        .box6{
+            background-color: #16ac2f;
+            grid-area: box6;
+        }
+        .box7{
+            background-color: #ff0095;
+            grid-area: box7;
+        }
+        .box8{
+            background-color: #00aaff;
+            grid-area: box8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box1"></div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+        <div class="box4"></div>
+        <div class="box5"></div>
+        <div class="box6"></div>
+        <div class="box7"></div>
+        <div class="box8"></div>
+    </div>
+</body>
+
+</html>
